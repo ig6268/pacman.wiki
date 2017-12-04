@@ -1,6 +1,5 @@
-Welcome to the pacman wiki!
-
-ljhlk
 
 
-ggggg
+
+사용설명서   v1.0
+1. 계정내에 있는 pacman
