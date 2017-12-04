@@ -29,7 +29,9 @@ gcc -std=c99 -Wall -Wextra -Werror   -c -o pacman.o pacman.c
 gcc -std=c99 -Wall -Wextra -Werror   -c -o mapa.o mapa.c
 gcc -std=c99 -Wall -Wextra -Werror   -c -o ui.o ui.c
 gcc -o pacman pacman.o mapa.o ui.o
-6.  
+6. pacman을 입력하면 아래와 같은 메시지가 나올것입니다.
+The program 'pacman' is currently not installed. You can install it by typing:
+sudo apt install pacman
 
 
 
