@@ -23,7 +23,14 @@
 2. Vircual Machine에 설치 되어있는 Ubuntu를 실행합니다. 설치참조 :: https://extrememanual.net/7223
 3. https://github.com 에 접속 후 pacman의 자료들(pacman-master)을 받은 후 terminal을 실행합니다. ※ 설치 경로 : 바탕화면으로 가정
 4. ls를 입력 후 현재 위치를 인지한 후에 cd 바탕화면 명령어를 입력해서 바탕화면으로 이동한 다음 cd pacman-master명령어를 입력하여 pacman-master폴더의 위치로 이동합니다.
-5. 
+5. 다시 ls를 입력하면 pacman-master폴더 안에있는 파일들이 나오게 되는데 make 명령어를 입력합니다.
+< make 명령어 입력 후 출력되는 메시지> (캡쳐본 활용)
+gcc -std=c99 -Wall -Wextra -Werror   -c -o pacman.o pacman.c
+gcc -std=c99 -Wall -Wextra -Werror   -c -o mapa.o mapa.c
+gcc -std=c99 -Wall -Wextra -Werror   -c -o ui.o ui.c
+gcc -o pacman pacman.o mapa.o ui.o
+6.  
+
 
 
 -----------------------------------------------------------------
