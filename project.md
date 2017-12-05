@@ -34,6 +34,7 @@ The program 'pacman' is currently not installed. You can install it by typing:
 sudo apt install pacman
 7. sudo apt install pacman 입력하라고 메시지가 출력됩니다. 입력하면 패스워드 입력하라고 메시지가 출력되는데
 현재 사용하고있는 사용자 pc의 암호를 입력합니다. 입력하면 아래와 같은 메시지가 나옵니다 (캡쳐본 활용)
+
 패키지 목록을 읽는 중입니다... 완료
 의존성 트리를 만드는 중입니다       
 상태 정보를 읽는 중입니다... 완료
