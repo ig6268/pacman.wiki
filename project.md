@@ -32,6 +32,29 @@ gcc -o pacman pacman.o mapa.o ui.o
 6. pacman을 입력하면 아래와 같은 메시지가 나올것입니다.
 The program 'pacman' is currently not installed. You can install it by typing:
 sudo apt install pacman
+7. sudo apt install pacman 입력하라고 메시지가 출력됩니다. 입력하면 패스워드 입력하라고 메시지가 출력되는데
+현재 사용하고있는 사용자 pc의 암호를 입력합니다. 입력하면 아래와 같은 메시지가 나옵니다 (캡쳐본 활용)
+패키지 목록을 읽는 중입니다... 완료
+의존성 트리를 만드는 중입니다       
+상태 정보를 읽는 중입니다... 완료
+다음 새 패키지를 설치할 것입니다:
+  pacman
+0개 업그레이드, 1개 새로 설치, 0개 제거 및 228개 업그레이드 안 함.
+22.2 k바이트 아카이브를 받아야 합니다.
+이 작업 후 87.0 k바이트의 디스크 공간을 더 사용하게 됩니다.
+받기:1 http://kr.archive.ubuntu.com/ubuntu xenial/universe amd64 pacman amd64 10-17.1 [22.2 kB]
+내려받기 22.2 k바이트, 소요시간 0초 (98.3 k바이트/초)
+Selecting previously unselected package pacman.
+(데이터베이스 읽는중 ...현재 223967개의 파일과 디렉터리가 설치되어 있습니다.)
+Preparing to unpack .../pacman_10-17.1_amd64.deb ...
+Unpacking pacman (10-17.1) ...
+Processing triggers for man-db (2.7.5-1) ...
+Processing triggers for gnome-menus (3.13.3-6ubuntu3.1) ...
+Processing triggers for desktop-file-utils (0.22-1ubuntu5) ...
+Processing triggers for bamfdaemon (0.5.3~bzr0+16.04.20160824-0ubuntu1) ...
+Rebuilding /usr/share/applications/bamf-2.index...
+Processing triggers for mime-support (3.59ubuntu1) ...
+pacman (10-17.1) 설정하는 중입니다 ...
 
 
 
